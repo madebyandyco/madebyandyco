@@ -14,6 +14,7 @@ After a decade as a developer, I moved into warehousing to see the whole system 
 - **Carrier tracking integrations:** live tracking for BEX, Mainfreight, DHL, MRL, FedEx and UPS, plus automated Twilio SMS delivery notifications
 - **ERP and stock tooling:** Python/FastAPI and Playwright service exposing iDempiere orders, shipments and stock to Google Sheets, plus stock reconciliation between our WMS and our 3PL's system
 - **Internal notification tool:** closed a recurring order-processing handoff failure and removed a daily source of follow-up emails
+- **External notification tool:** automated sending of client notification emails for payment reminders and storage fee warnings
 - **WHS automation:** automated recording of pre-starts, near-misses and toolbox meetings, with weekly reporting
 - **Container status board:** live shipping dashboard for upcoming container deliveries and collections
 - **Driver logistics PWA:** offline-capable delivery app with Google Sign-In, Sheets sync, GPS-tagged proof-of-delivery photos and map routing
